@@ -178,3 +178,6 @@ main{animation:enter .7s ease both}
 .jp.rv,.jp.rv.in{opacity:0;transform:translateY(10px) scale(.96)}
 .jp.rv.show{opacity:1;transform:none}
 .hlogo{margin-bottom:2.8rem}
+
+body[data-t="forge"]{--bg:#0b1112;--navy:#14201e;--ink:#edf2ec;--mut:#a2b0a8;--acc:#ff9248;--a2:#75d8bd;--panel:#101a19}
+.logos a:nth-child(5) img{animation-delay:-4.8s}
