@@ -290,7 +290,7 @@ def refresh(d):
         (x for x in repos if not x.get("fork")),
         key=lambda x: -x.get("stargazers_count", 0),
     )
-    for r in own[:40]:
+    for r in own[:150]:
         try:
             for k, v in call(r["languages_url"]).items():
                 counts[k] = counts.get(k, 0) + v
