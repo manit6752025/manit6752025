@@ -3,17 +3,16 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090A0F,35:14213D,70:6C3BFF,100:00D4FF&height=220&section=header&text=MANIT%20ARORA&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=Building%20things%20that%20make%20technology%20better&descAlignY=57&descSize=17&animation=fadeIn" alt="Animated header banner"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=850&lines=AI+systems+%7C+Developer+tools+%7C+Linux;Build.+Break.+Learn.+Improve.;AXIOM-AI+%7C+boxr+%7C+QuantumGrid+OS+%7C+WiFi+Analyzer+Pro+%7C+FORGE;A+random+person+exploring+technological+advancement+and+peace.;I+run+on+coffee+and+late-night+peace.;I+disappear+before+a+deadline.+Sometimes." alt="Animated typing text"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=850&lines=AI+systems+%7C+Developer+tools+%7C+Linux;Build.+Break.+Learn.+Improve.;AXIOM-AI+%7C+boxr+%7C+QuantumGrid+OS+%7C+WiFi+Analyzer+Pro+%7C+EMBER-Client;A+random+person+exploring+technological+advancement+and+peace.;I+run+on+coffee+and+late-night+peace.;I+disappear+before+a+deadline.+Sometimes." alt="Animated typing text"/>
 </a>
 
 <p>
   <a href="https://github.com/manit6752025"><img src="https://img.shields.io/badge/GitHub-manit6752025-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
-  <a href="https://manit-arora.me"><img src="https://img.shields.io/badge/Website-manit--arora.me-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=090A0F" alt="Website"/></a>
-  <a href="https://github.com/Irven-systems/AXIOM-AI"><img src="https://img.shields.io/badge/Flagship-AXIOM--AI-6C3BFF?style=for-the-badge&logo=github" alt="AXIOM-AI"/></a>
+  <a href="https://github.com/manit6752025/AXIOM-AI"><img src="https://img.shields.io/badge/Flagship-AXIOM--AI-6C3BFF?style=for-the-badge&logo=github" alt="AXIOM-AI"/></a>
   <a href="https://github.com/netcore-technologies/boxr"><img src="https://img.shields.io/badge/Project-boxr-FF7A18?style=for-the-badge&logo=github" alt="boxr"/></a>
   <a href="https://github.com/NetCore-Technologies/wifi-analyzer-pro"><img src="https://img.shields.io/badge/Project-WiFi%20Analyzer%20Pro-00A6A6?style=for-the-badge&logo=wifi" alt="WiFi Analyzer Pro"/></a>
   <a href="https://github.com/NetCore-Technologies/quantumgrid-os"><img src="https://img.shields.io/badge/Project-QuantumGrid%20OS-14213D?style=for-the-badge&logo=linux&logoColor=white" alt="QuantumGrid OS"/></a>
-  <a href="https://github.com/NetCore-Technologies/FORGE"><img src="https://img.shields.io/badge/Project-FORGE-ff9248?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=090A0F" alt="FORGE"/></a>
+  <a href="https://github.com/manit6752025/EMBER-Client"><img src="https://img.shields.io/badge/Project-EMBER--Client-FF6A00?style=for-the-badge&logo=github" alt="EMBER-Client"/></a>
 </p>
 
 ### *“A Random Person Exploring The Whereabouts of Technological Advancement and Peace.”*
@@ -30,8 +29,8 @@ I mostly work with **Python, TypeScript, Linux, and networking**, and I'm curren
 
 - 🧠 **AXIOM-AI**: an AI experimentation and workflow platform.
 - 📦 **boxr** and 🧩 **QuantumGrid OS**: systems and networking projects under NetCore Technologies.
-- 🔥 **FORGE**: a local-first developer workbench for project verification, automation guardrails and execution evidence.
 - 📡 **WiFi Analyzer Pro**: wireless-network visibility.
+- 🔥 **EMBER-Client**: a modular Minecraft client with minigame HUDs and a private test lab.
 - 🏢 Running **NetCore Technologies**, the company behind it all.
 - 🔧 Into Linux, Wi-Fi, DNS, routers, diagnostics, and self-hosting.
 - 🐹🦀 Learning **Go** and **Rust**.
@@ -45,7 +44,7 @@ I mostly work with **Python, TypeScript, Linux, and networking**, and I'm curren
 
 ## 🚀 Featured projects
 
-### 🧠 [AXIOM-AI](https://github.com/Irven-systems/AXIOM-AI)
+### 🧠 [AXIOM-AI](https://github.com/manit6752025/AXIOM-AI)
 
 **Know what fits before you train.** Inspect models, clean JSONL datasets, check VRAM/RAM fit, and run local LoRA fine-tuning or MCP servers.
 
@@ -53,11 +52,11 @@ I mostly work with **Python, TypeScript, Linux, and networking**, and I'm curren
 - **Approach:** Everything is discoverable in the GUI (`axiom gui`), while the CLI stays useful for automation and advanced workflows.
 - **Goal:** A maintainable, documented platform where features are testable and the roadmap reflects reality.
 
-[![Repository stars](https://img.shields.io/github/stars/Irven-systems/AXIOM-AI?style=flat-square&label=stars)](https://github.com/Irven-systems/AXIOM-AI/stargazers)
-[![Latest release](https://img.shields.io/github/v/release/Irven-systems/AXIOM-AI?include_prereleases&sort=semver&style=flat-square&label=release)](https://github.com/Irven-systems/AXIOM-AI/releases)
-[![Open issues](https://img.shields.io/github/issues/Irven-systems/AXIOM-AI?style=flat-square)](https://github.com/Irven-systems/AXIOM-AI/issues)
+[![Repository stars](https://img.shields.io/github/stars/manit6752025/AXIOM-AI?style=flat-square&label=stars)](https://github.com/manit6752025/AXIOM-AI/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/manit6752025/AXIOM-AI?include_prereleases&sort=semver&style=flat-square&label=release)](https://github.com/manit6752025/AXIOM-AI/releases)
+[![Open issues](https://img.shields.io/github/issues/manit6752025/AXIOM-AI?style=flat-square)](https://github.com/manit6752025/AXIOM-AI/issues)
 
-⭐ **Like it? [Star AXIOM-AI](https://github.com/Irven-systems/AXIOM-AI) to follow along.**
+⭐ **Like it? [Star AXIOM-AI](https://github.com/manit6752025/AXIOM-AI) to follow along.**
 
 ### 📦 [boxr](https://github.com/netcore-technologies/boxr)
 
@@ -86,19 +85,19 @@ A real-time WiFi diagnostic dashboard with a Python backend and React frontend. 
 
 ⭐ **Star [QuantumGrid OS](https://github.com/NetCore-Technologies/quantumgrid-os) if router firmware is your thing.**
 
-### 🔥 [FORGE](https://github.com/NetCore-Technologies/FORGE)
+### 🔥 [EMBER-Client](https://github.com/manit6752025/EMBER-Client)
 
-**A forge for your developer workflow.** A local-first developer workbench for project verification, automation guardrails, webhook signature validation and execution evidence.
+**A modular Minecraft client with a dark ClickGUI, minigame HUDs and a private test lab.** A Fabric mod for Java Edition with version-specific adapters, saved profiles, a draggable HUD editor and BedWars, SkyWars, Duels and Bridge packs, plus a separate Bedrock companion world.
 
-- **Focus:** Dependable project checks, visible repository health and explicit automation boundaries without a hosted control plane.
-- **Approach:** A dependency-free Node.js CLI to inspect a repo, verify it, guard tool access and keep local evidence.
-- **Status:** Early development. Run it from source for now.
+- **Focus:** A shared, version-independent core with isolated adapters for each Minecraft version, built and tested one version at a time.
+- **Built for:** Private worlds and servers where you have permission to test.
+- **Status:** Early development, with no production releases yet.
 
-[![Repository stars](https://img.shields.io/github/stars/NetCore-Technologies/FORGE?style=flat-square&label=stars)](https://github.com/NetCore-Technologies/FORGE/stargazers)
-[![Open issues](https://img.shields.io/github/issues/NetCore-Technologies/FORGE?style=flat-square)](https://github.com/NetCore-Technologies/FORGE/issues)
-[![Website](https://img.shields.io/badge/website-FORGE-ff9248?style=flat-square)](https://netcore-technologies.github.io/FORGE/)
+[![Repository stars](https://img.shields.io/github/stars/manit6752025/EMBER-Client?style=flat-square&label=stars)](https://github.com/manit6752025/EMBER-Client/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/manit6752025/EMBER-Client?include_prereleases&sort=semver&style=flat-square&label=release)](https://github.com/manit6752025/EMBER-Client/releases)
+[![Open issues](https://img.shields.io/github/issues/manit6752025/EMBER-Client?style=flat-square)](https://github.com/manit6752025/EMBER-Client/issues)
 
-⭐ **Into developer tooling? [Star FORGE](https://github.com/NetCore-Technologies/FORGE) to follow along.**
+⭐ **Into Minecraft modding? [Star EMBER-Client](https://github.com/manit6752025/EMBER-Client).**
 
 ### 🏢 [NetCore Technologies](https://github.com/Netcore-Technologies)
 
@@ -112,13 +111,13 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,go,rust,ts,js,nodejs,react,vite,html,css,bash,linux,git,github,docker,sqlite,fastapi,vscode&perline=8" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=python,java,go,rust,ts,js,react,vite,html,css,bash,linux,git,github,docker,sqlite,fastapi,vscode&perline=8" alt="Technology icons"/>
 
 </div>
 
 | Area | Interests |
 |---|---|
-| **Languages** | Python, TypeScript, JavaScript, Bash, Go (learning), Rust (learning) |
+| **Languages** | Python, TypeScript, JavaScript, Java, Bash, Go (learning), Rust (learning) |
 | **AI & data** | Model workflows, dataset tooling, evaluation, experimentation |
 | **Frontend** | React, Vite, HTML, CSS, accessible interfaces |
 | **Backend & tooling** | APIs, CLI design, diagnostics, automated testing |
@@ -137,15 +136,15 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 <br/>
 
-<img src="stats/stats.svg?v=1796513893" width="49%" alt="GitHub stats"/>
-<img src="stats/langs.svg?v=1796513893" width="49%" alt="Top languages"/>
+<img src="stats/stats.svg?v=1" width="49%" alt="GitHub stats"/>
+<img src="stats/langs.svg?v=1" width="49%" alt="Top languages"/>
 
-<img src="stats/streak.svg?v=1796513893" width="49%" alt="Contribution streak"/>
-<img src="stats/achievements.svg?v=1796513893" width="49%" alt="Achievements"/>
+<img src="stats/streak.svg?v=1" width="49%" alt="Contribution streak"/>
+<img src="stats/achievements.svg?v=1" width="49%" alt="Achievements"/>
 
 <br/>
 
-<img src="stats/trophies.svg?v=1796513893" width="98%" alt="Trophies"/>
+<img src="stats/trophies.svg?v=1" width="98%" alt="Trophies"/>
 
 <br/>
 
@@ -168,13 +167,13 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 <h3>🏢 NetCore Technologies</h3>
 
-<img src="stats/org/stats.svg?v=1796513893" width="49%" alt="NetCore Technologies stats"/>
-<img src="stats/org/langs.svg?v=1796513893" width="49%" alt="NetCore Technologies languages"/>
+<img src="stats/org/stats.svg?v=1" width="49%" alt="NetCore Technologies stats"/>
+<img src="stats/org/langs.svg?v=1" width="49%" alt="NetCore Technologies languages"/>
 
-<img src="stats/org/streak.svg?v=1796513893" width="49%" alt="NetCore Technologies commit streak"/>
-<img src="stats/org/achievements.svg?v=1796513893" width="49%" alt="NetCore Technologies achievements"/>
+<img src="stats/org/streak.svg?v=1" width="49%" alt="NetCore Technologies commit streak"/>
+<img src="stats/org/achievements.svg?v=1" width="49%" alt="NetCore Technologies achievements"/>
 
-<img src="stats/org/trophies.svg?v=1796513893" width="98%" alt="NetCore Technologies trophies"/>
+<img src="stats/org/trophies.svg?v=1" width="98%" alt="NetCore Technologies trophies"/>
 
 </div>
 
@@ -182,11 +181,11 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 | Repository | Commits / month | Stars | Latest release | Issues |
 |---|---|---|---|---|
-| **AXIOM-AI** | ![c](https://img.shields.io/github/commit-activity/m/Irven-systems/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/Irven-systems/AXIOM-AI?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/Irven-systems/AXIOM-AI?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/Irven-systems/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
+| **AXIOM-AI** | ![c](https://img.shields.io/github/commit-activity/m/manit6752025/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/manit6752025/AXIOM-AI?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/manit6752025/AXIOM-AI?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/manit6752025/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
 | **boxr** | ![c](https://img.shields.io/github/commit-activity/m/netcore-technologies/boxr?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/netcore-technologies/boxr?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/netcore-technologies/boxr?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/netcore-technologies/boxr?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
 | **WiFi Analyzer Pro** | ![c](https://img.shields.io/github/commit-activity/m/NetCore-Technologies/wifi-analyzer-pro?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/NetCore-Technologies/wifi-analyzer-pro?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/NetCore-Technologies/wifi-analyzer-pro?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/NetCore-Technologies/wifi-analyzer-pro?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
 | **QuantumGrid OS** | ![c](https://img.shields.io/github/commit-activity/m/NetCore-Technologies/quantumgrid-os?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/NetCore-Technologies/quantumgrid-os?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/NetCore-Technologies/quantumgrid-os?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/NetCore-Technologies/quantumgrid-os?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
-| **FORGE** | ![c](https://img.shields.io/github/commit-activity/m/NetCore-Technologies/FORGE?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/NetCore-Technologies/FORGE?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/NetCore-Technologies/FORGE?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/NetCore-Technologies/FORGE?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
+| **EMBER-Client** | ![c](https://img.shields.io/github/commit-activity/m/manit6752025/EMBER-Client?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/manit6752025/EMBER-Client?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/manit6752025/EMBER-Client?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/manit6752025/EMBER-Client?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
 
 <div align="center">
 
@@ -197,7 +196,7 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 </div>
 
-> Stats cards and trophies are generated by a GitHub Action and refresh every hour, rebuilt from scratch on each run. Commit totals count every non-merge commit on every branch of my repos and of NetCore-Technologies, counted once even if it sits on several branches. The NetCore cards also include my personal commits, merged PRs and contributions, since I'm the only member. Stars, repos and followers include my personal account and NetCore-Technologies, which also has its own set of cards above. Merged PRs are public pull requests I authored that were merged.
+> Stats cards and trophies are generated by a GitHub Action and refresh every hour, rebuilt from scratch on each run. Every repo, new or old, is picked up automatically on each run, and commit totals count every non-merge commit on every branch, counted once even if it sits on several branches. The NetCore cards also include my personal commits, merged PRs and contributions, since I'm the only member. Stars, repos and followers include my personal account and NetCore-Technologies, which also has its own set of cards above. Merged PRs are public pull requests I authored that were merged.
 
 ---
 
@@ -217,11 +216,11 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 | | Highlight | Where |
 |---|---|---|
-| 🧠 | Building **AXIOM-AI**, an AI engineering platform | [Repo](https://github.com/Irven-systems/AXIOM-AI) |
+| 🧠 | Building **AXIOM-AI**, an AI engineering platform | [Repo](https://github.com/manit6752025/AXIOM-AI) |
 | 📦 | Shipping **boxr** under NetCore Technologies | [Repo](https://github.com/netcore-technologies/boxr) |
 | 📡 | Created **WiFi Analyzer Pro** for wireless visibility | [Repo](https://github.com/NetCore-Technologies/wifi-analyzer-pro) |
 | 🧩 | Developing **QuantumGrid OS** | [Repo](https://github.com/NetCore-Technologies/quantumgrid-os) |
-| 🔥 | Building **FORGE**, a local-first developer workbench | [Repo](https://github.com/NetCore-Technologies/FORGE) |
+| 🔥 | Building **EMBER-Client**, a modular Minecraft client | [Repo](https://github.com/manit6752025/EMBER-Client) |
 | 🔐 | Security research and responsible disclosure | [HackerOne](https://hackerone.com/manit6752025) |
 | 🏢 | Founded and run **NetCore Technologies** | [Org](https://github.com/Netcore-Technologies) |
 
@@ -242,7 +241,7 @@ The goal isn't to know everything. It's to keep asking better questions, build t
 ```text
 $ axiom status
 AI experiments       : ongoing
-Open-source projects : compiling (AXIOM-AI, boxr, WiFi Analyzer Pro, QuantumGrid OS, FORGE)
+Open-source projects : compiling (AXIOM-AI, boxr, WiFi Analyzer Pro, QuantumGrid OS, EMBER-Client)
 Network curiosity    : 100%
 Learning             : Go, Rust
 Coffee level         : critically important
@@ -266,14 +265,11 @@ Peace                : still being explored
 <a href="mailto:manit672025@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://github.com/Irven-systems/AXIOM-AI">
+<a href="https://github.com/manit6752025/AXIOM-AI">
   <img src="https://img.shields.io/badge/Explore-AXIOM--AI-6C3BFF?style=for-the-badge&logo=github" alt="Explore AXIOM-AI"/>
 </a>
 <a href="https://github.com/netcore-technologies/boxr">
   <img src="https://img.shields.io/badge/Explore-boxr-FF7A18?style=for-the-badge&logo=github" alt="Explore boxr"/>
-</a>
-<a href="https://github.com/NetCore-Technologies/FORGE">
-  <img src="https://img.shields.io/badge/Explore-FORGE-ff9248?style=for-the-badge&logo=github" alt="Explore FORGE"/>
 </a>
 
 ### *Build with curiosity. Debug with patience. Ship with purpose.*
