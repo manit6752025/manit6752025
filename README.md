@@ -9,7 +9,7 @@
 <p>
   <a href="https://github.com/manit6752025"><img src="https://img.shields.io/badge/GitHub-manit6752025-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
   <a href="https://manit-arora.me"><img src="https://img.shields.io/badge/Website-manit--arora.me-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=090A0F" alt="Website"/></a>
-  <a href="https://github.com/manit6752025/AXIOM-AI"><img src="https://img.shields.io/badge/Flagship-AXIOM--AI-6C3BFF?style=for-the-badge&logo=github" alt="AXIOM-AI"/></a>
+  <a href="https://github.com/Irvin-systems/AXIOM-AI"><img src="https://img.shields.io/badge/Flagship-AXIOM--AI-6C3BFF?style=for-the-badge&logo=github" alt="AXIOM-AI"/></a>
   <a href="https://github.com/netcore-technologies/boxr"><img src="https://img.shields.io/badge/Project-boxr-FF7A18?style=for-the-badge&logo=github" alt="boxr"/></a>
   <a href="https://github.com/NetCore-Technologies/wifi-analyzer-pro"><img src="https://img.shields.io/badge/Project-WiFi%20Analyzer%20Pro-00A6A6?style=for-the-badge&logo=wifi" alt="WiFi Analyzer Pro"/></a>
   <a href="https://github.com/NetCore-Technologies/quantumgrid-os"><img src="https://img.shields.io/badge/Project-QuantumGrid%20OS-14213D?style=for-the-badge&logo=linux&logoColor=white" alt="QuantumGrid OS"/></a>
@@ -45,7 +45,7 @@ I mostly work with **Python, TypeScript, Linux, and networking**, and I'm curren
 
 ## 🚀 Featured projects
 
-### 🧠 [AXIOM-AI](https://github.com/manit6752025/AXIOM-AI)
+### 🧠 [AXIOM-AI](https://github.com/Irvin-systems/AXIOM-AI)
 
 **Know what fits before you train.** Inspect models, clean JSONL datasets, check VRAM/RAM fit, and run local LoRA fine-tuning or MCP servers.
 
@@ -53,11 +53,11 @@ I mostly work with **Python, TypeScript, Linux, and networking**, and I'm curren
 - **Approach:** Everything is discoverable in the GUI (`axiom gui`), while the CLI stays useful for automation and advanced workflows.
 - **Goal:** A maintainable, documented platform where features are testable and the roadmap reflects reality.
 
-[![Repository stars](https://img.shields.io/github/stars/manit6752025/AXIOM-AI?style=flat-square&label=stars)](https://github.com/manit6752025/AXIOM-AI/stargazers)
-[![Latest release](https://img.shields.io/github/v/release/manit6752025/AXIOM-AI?include_prereleases&sort=semver&style=flat-square&label=release)](https://github.com/manit6752025/AXIOM-AI/releases)
-[![Open issues](https://img.shields.io/github/issues/manit6752025/AXIOM-AI?style=flat-square)](https://github.com/manit6752025/AXIOM-AI/issues)
+[![Repository stars](https://img.shields.io/github/stars/Irvin-systems/AXIOM-AI?style=flat-square&label=stars)](https://github.com/Irvin-systems/AXIOM-AI/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/Irvin-systems/AXIOM-AI?include_prereleases&sort=semver&style=flat-square&label=release)](https://github.com/Irvin-systems/AXIOM-AI/releases)
+[![Open issues](https://img.shields.io/github/issues/Irvin-systems/AXIOM-AI?style=flat-square)](https://github.com/Irvin-systems/AXIOM-AI/issues)
 
-⭐ **Like it? [Star AXIOM-AI](https://github.com/manit6752025/AXIOM-AI) to follow along.**
+⭐ **Like it? [Star AXIOM-AI](https://github.com/Irvin-systems/AXIOM-AI) to follow along.**
 
 ### 📦 [boxr](https://github.com/netcore-technologies/boxr)
 
@@ -182,7 +182,7 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 | Repository | Commits / month | Stars | Latest release | Issues |
 |---|---|---|---|---|
-| **AXIOM-AI** | ![c](https://img.shields.io/github/commit-activity/m/manit6752025/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/manit6752025/AXIOM-AI?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/manit6752025/AXIOM-AI?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/manit6752025/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
+| **AXIOM-AI** | ![c](https://img.shields.io/github/commit-activity/m/Irvin-systems/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/Irvin-systems/AXIOM-AI?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/Irvin-systems/AXIOM-AI?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/Irvin-systems/AXIOM-AI?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
 | **boxr** | ![c](https://img.shields.io/github/commit-activity/m/netcore-technologies/boxr?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/netcore-technologies/boxr?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/netcore-technologies/boxr?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/netcore-technologies/boxr?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
 | **WiFi Analyzer Pro** | ![c](https://img.shields.io/github/commit-activity/m/NetCore-Technologies/wifi-analyzer-pro?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/NetCore-Technologies/wifi-analyzer-pro?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/NetCore-Technologies/wifi-analyzer-pro?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/NetCore-Technologies/wifi-analyzer-pro?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
 | **QuantumGrid OS** | ![c](https://img.shields.io/github/commit-activity/m/NetCore-Technologies/quantumgrid-os?style=for-the-badge&color=6C3BFF&labelColor=090A0F) | ![s](https://img.shields.io/github/stars/NetCore-Technologies/quantumgrid-os?style=for-the-badge&color=00D4FF&labelColor=090A0F) | ![r](https://img.shields.io/github/v/release/NetCore-Technologies/quantumgrid-os?include_prereleases&style=for-the-badge&color=14213D&labelColor=090A0F) | ![i](https://img.shields.io/github/issues/NetCore-Technologies/quantumgrid-os?style=for-the-badge&color=6C3BFF&labelColor=090A0F) |
@@ -217,7 +217,7 @@ My company, home to **boxr**, **QuantumGrid OS** and more. Everything under the 
 
 | | Highlight | Where |
 |---|---|---|
-| 🧠 | Building **AXIOM-AI**, an AI engineering platform | [Repo](https://github.com/manit6752025/AXIOM-AI) |
+| 🧠 | Building **AXIOM-AI**, an AI engineering platform | [Repo](https://github.com/Irvin-systems/AXIOM-AI) |
 | 📦 | Shipping **boxr** under NetCore Technologies | [Repo](https://github.com/netcore-technologies/boxr) |
 | 📡 | Created **WiFi Analyzer Pro** for wireless visibility | [Repo](https://github.com/NetCore-Technologies/wifi-analyzer-pro) |
 | 🧩 | Developing **QuantumGrid OS** | [Repo](https://github.com/NetCore-Technologies/quantumgrid-os) |
@@ -266,7 +266,7 @@ Peace                : still being explored
 <a href="mailto:manit672025@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="https://github.com/manit6752025/AXIOM-AI">
+<a href="https://github.com/Irvin-systems/AXIOM-AI">
   <img src="https://img.shields.io/badge/Explore-AXIOM--AI-6C3BFF?style=for-the-badge&logo=github" alt="Explore AXIOM-AI"/>
 </a>
 <a href="https://github.com/netcore-technologies/boxr">
