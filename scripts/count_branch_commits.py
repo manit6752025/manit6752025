@@ -123,8 +123,6 @@ def main():
 
     repos = {}
     for r in list_repos():
-        if r.get("fork"):
-            continue
         full = r["full_name"]
         pushed = r.get("pushed_at") or ""
         old = cache.get(full)
@@ -133,7 +131,7 @@ def main():
             continue
         result = count_repo(full)
         if result:
-            repos[full] = {"pushed": pushed, **result}
+            repos[full] = {"pushed": pushed, "fork": bool(r.get("fork")), **result}
         elif old:
             repos[full] = old
 
@@ -141,12 +139,10 @@ def main():
     user_all = 0
     for full, info in repos.items():
         owner = full.split("/")[0]
-        if owner.lower() == OWNER.lower():
-            totals[owner] = totals.get(owner, 0) + info["mine"]
-            user_all += info["mine"]
-        else:
-            totals[owner] = totals.get(owner, 0) + info["all"]
-            user_all += info["all"]
+        yours = owner.lower() == OWNER.lower() or info.get("fork")
+        n = info["mine"] if yours else info["all"]
+        totals[owner] = totals.get(owner, 0) + n
+        user_all += n
     totals["__user_all__"] = user_all
 
     os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
