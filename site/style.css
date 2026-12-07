@@ -181,3 +181,5 @@ main{animation:enter .7s ease both}
 
 body[data-t="forge"]{--bg:#0b1112;--navy:#14201e;--ink:#edf2ec;--mut:#a2b0a8;--acc:#ff9248;--a2:#75d8bd;--panel:#101a19}
 .logos a:nth-child(5) img{animation-delay:-4.8s}
+
+body[data-t="ember"]{--bg:#0d0a09;--navy:#2a1209;--ink:#f7ece4;--mut:#b9a79b;--acc:#ff6a00;--a2:#ffb000;--panel:#171110}
